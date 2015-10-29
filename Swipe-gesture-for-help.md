@@ -6,4 +6,4 @@ When enabled, the first time that your user enters Smooch through a button tap o
 
 This functionality is enabled by default. To learn more about how to control it, please visit our [API reference](http://docs.smooch.io/api)
 
-![Gesture in action](/images/gesture.gif)
+![Gesture in action](http://docs.supportkit.io/images/gesture.gif)
