@@ -2,7 +2,7 @@
 
 Smooch can also instantly embed your Zendesk Help Center in your app. This will give your users the ability to search your Zendesk knowledge base without leaving the app.
 
-![kb search](loginandsearch.jpg)
+![kb search](http://docs.supportkit.io/images/loginandsearch.jpg)
 
 To show the Zendesk knowledge base search, call the init API in the SDK with your Zendesk Help Center URL:
 
@@ -28,12 +28,12 @@ NOTE: Smooch only accepts category, section or forum ids, and not article ids.
 
 In HelpCenter, look for the word 'sections' or 'categories' in the URL, as shown in the images below.
 
-![hc 2](/images/hcurl2.png)
-![hc 1](/images/hcurl1.png)
+![hc 2](http://docs.supportkit.io/images/hcurl2.png)
+![hc 1](http://docs.supportkit.io/images/hcurl1.png)
 
 If you're using an older version of Zendesk, look for the word 'forums' in the URL, as shown in the image below.
 
-![hc 3](/images/hcurl3.png)
+![hc 3](http://docs.supportkit.io/images/hcurl3.png)
 
 For example, to configure the SDK to only show articles under category ID 200033675:
 
