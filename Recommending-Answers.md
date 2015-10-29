@@ -1,6 +1,3 @@
-
-# Recommending answers
-
 Recommending content to your users is a great way to share important information, and solve users' problems before they have to tap the "Messages" button. Smooch beautifully previews your recommendations, so users can easily browse and find the one they are looking for. Content can be from any URL including online videos like Youtube.
 
 ![Recommended answers](http://docs.supportkit.io/images/recommended.png)
