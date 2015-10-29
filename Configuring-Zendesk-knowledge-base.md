@@ -1,5 +1,3 @@
-### Configuring Zendesk knowledge base
-
 Smooch can also instantly embed your Zendesk Help Center in your app. This will give your users the ability to search your Zendesk knowledge base without leaving the app.
 
 ![kb search](http://docs.supportkit.io/images/loginandsearch.jpg)
