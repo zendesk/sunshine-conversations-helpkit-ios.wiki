@@ -6,7 +6,7 @@ Smooch can also instantly embed your Zendesk Help Center in your app. This will 
 
 To show the Zendesk knowledge base search, call the init API in the SDK with your Zendesk Help Center URL:
 
-```objective_c
+```objc
 SKTSettings* settings = [SKTSettings settingsWithAppToken:@"YOURAPPTOKEN"];
 settings.knowledgeBaseURL = @"https://smooch.zendesk.com"; //TODO: Replace with your own Zendesk URL
 [Smooch initWithSettings:settings]; 
@@ -37,7 +37,7 @@ If you're using an older version of Zendesk, look for the word 'forums' in the U
 
 For example, to configure the SDK to only show articles under category ID 200033675:
 
-```objective_c
+```objc
 SKTSettings* settings = [SKTSettings settingsWithAppToken:@"YOURAPPTOKEN"];
 settings.knowledgeBaseURL = @"https://smooch.zendesk.com";
 
@@ -54,7 +54,7 @@ settings.excludeSearchResultsIf(SKTSearchResultsFilterMode.ResultIsNotIn, catego
 
 Or, if instead you wanted to filter out all articles under section ID 200369774, your configuration would look like this:
 
-```objective_c
+```objc
 [settings excludeSearchResultsIf:SKTSearchResultIsIn
                       categories:nil
                         sections:@[@200369774]];
@@ -65,7 +65,7 @@ settings.excludeSearchResultsIf(SKTSearchResultsFilterMode.ResultIsIn, categorie
 
 To configure filters using the older forum IDs, add forum IDs to the sections parameter like so:
 
-```objective_c
+```objc
 [settings excludeSearchResultsIf:SKTSearchResultIsIn
                       categories:nil
                         sections:@[@200369774, @21931073]];
