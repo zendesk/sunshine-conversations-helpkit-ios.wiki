@@ -1,6 +1,6 @@
 Recommending content to your users is a great way to share important information, and solve users' problems before they have to tap the "Messages" button. Smooch Help Kit beautifully previews your recommendations, so users can easily browse and find the one they are looking for. Content can be from any URL including online videos like Youtube.
 
-![Recommended answers](http://docs.supportkit.io/images/recommended.png)
+![Recommended answers](http://docs.smooch.io/images/recommended.png)
 
 The Smooch Help Kit SDK provides two types of recommendations - a static default list of recommendations, and one dynamic top recommendation.
 
